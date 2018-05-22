@@ -1,21 +1,21 @@
 # Progress Report
 ## Accomplished directly via transpiler
 
-*     map arithematical operators from FORTRAN to corresponding in python
-*     map logical operators from FORTRAN to corresponsing operators in python
-*     retain comments as comments
-*     map dabs,dsqrt,dlog,dexp,dacos functions correctly
-*     replace FORTRAN do to Python for-loop
-*     replace irrelevant conditions like endif
-*     add : after function definition
-*     remove datatype declarations
+* map arithematical operators from FORTRAN to corresponding in python
+* map logical operators from FORTRAN to corresponsing operators in python
+* retain comments as comments
+* map dabs,dsqrt,dlog,dexp,dacos functions correctly
+* replace FORTRAN do to Python for-loop
+* replace irrelevant conditions like endif
+* add : after function definition
+* remove datatype declarations
 
 ## Accomplished manually
 
-*     GOTO statements
-**         99
-**         999
-*     pseudo-code upto line 22,612 for degrad
+* GOTO statements
+** 99
+** 999
+* pseudo-code upto line 22,612 for degrad
 
 ## TO-DO (22-29 )
 
