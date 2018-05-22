@@ -13,15 +13,15 @@
 ## Accomplished manually
 
 * GOTO statements
-** 99
-** 999
+  * 99
+  * 999
 * pseudo-code upto line 22,612 for degrad
 
 ## TO-DO (22-29 )
 
-*     manage implicit declarations
-*     map EQ,GT,LT comparisons
-*     read all precision format options
-*     map precision format
-*     complete pseudo code for degrad
-*     convert labels to functions
+* manage implicit declarations
+* map EQ,GT,LT comparisons
+* read all precision format options
+* map precision format
+* complete pseudo code for degrad
+* convert labels to functions
