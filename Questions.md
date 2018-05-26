@@ -10,5 +10,5 @@
 ***
 29.05.2018 <br>
 <ol>
-<li> does the code need to be in python 3 or python 2 is fine ? 
+<li> Does the code need to be in python 3 or python 2 is fine ? 
 </ol>
