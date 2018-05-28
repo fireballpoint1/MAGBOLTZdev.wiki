@@ -11,4 +11,5 @@
 29.05.2018 <br>
 <ol>
 <li> Does the code need to be in python 3 or python 2 is fine ? 
+<li> Maintain the input format or take space separated is fine? comma separated will take extra parsing. Space separated will make GUI a tad bit easier
 </ol>
