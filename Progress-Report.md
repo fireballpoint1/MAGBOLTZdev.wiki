@@ -1,6 +1,6 @@
 # Progress Report
 ## Accomplished directly via transpiler
-
+* <a href="https://github.com/fireballpoint1/GasSimulator/blob/master/degrad.py">Current py module</a>
 * map arithematical operators from FORTRAN to corresponding in python
 * map logical operators from FORTRAN to corresponsing operators in python
 * retain comments as comments
@@ -12,12 +12,13 @@
 * map EQ,GT,LT comparisons
 * map double precision to float declaration
 
+
 ## Accomplished manually
 
 * GOTO statements
   * 99
   * 999
-* pseudo-code upto line 22,612 for degrad
+* pseudo-code upto line 22,768 for degrad
 * converted do loops till 22768 into for loops
 * converted array 
 
