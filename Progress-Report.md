@@ -29,3 +29,4 @@
 * map precision format
 * complete pseudo code for degrad
 * convert labels to functions
+* change input format to spaces instead of commas
