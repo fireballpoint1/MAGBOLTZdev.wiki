@@ -1,6 +1,6 @@
 # Progress Report
 ## Accomplished directly via transpiler
-* <a href="https://github.com/fireballpoint1/GasSimulator/blob/master/degrad.py">Current py module</a>
+* <a href="https://github.com/fireballpoint1/GasSimulator/blob/master/degrad.py">Current py module for degrad</a>
 * map arithematical operators from FORTRAN to corresponding in python
 * map logical operators from FORTRAN to corresponsing operators in python
 * retain comments as comments
