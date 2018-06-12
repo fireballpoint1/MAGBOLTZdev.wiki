@@ -4,6 +4,6 @@ Welcome to the MAGBOLTZdev wiki!
 * manage #yet to be statements and GO TO which might have been left 
 * make separate functions for ENTRY in RM48
 * remove all labels 
-* DOUBLE PRECISION def DMAX0(IA,IB)
-  DOUBLE PRECISION def DMIN0(IA,IB)
-  DOUBLE PRECISION def DRAND48(DUMMY)
+* DOUBLE PRECISION def DMAX0(IA,IB)<br>
+  DOUBLE PRECISION def DMIN0(IA,IB)<br>
+  DOUBLE PRECISION def DRAND48(DUMMY)<br>
