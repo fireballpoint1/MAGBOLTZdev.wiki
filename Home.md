@@ -13,3 +13,4 @@ Welcome to the MAGBOLTZdev wiki!
 * DOUBLE PRECISION def DMAX0(IA,IB)<br>
   DOUBLE PRECISION def DMIN0(IA,IB)<br>
   DOUBLE PRECISION def DRAND48(DUMMY)<br>
+* increment all range second argument by 1 unit 
