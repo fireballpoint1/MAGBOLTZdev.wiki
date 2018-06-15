@@ -18,7 +18,7 @@
 * convert labels to functions
 
 ## Accomplished manually
-
+* Created UI for degrad input
 * GOTO statements
 * converted do loops till 22768 into for loops
 * converted array 
