@@ -33,6 +33,16 @@
 * learn working with hd5 database system
 
 #13.06.2018
+## Structure : 
+* degrad1.py + 
+* csstfbN.py + 
+* csstfNe.py + 
+* splitN.py +
+* csstfN.py + 
+* calcn.py + 
+* cgasn.py + 
+* gasn.py
+
 ## RECENT
 * implementing modularity on gasN functions
 * implementing modularity on calcN functions
