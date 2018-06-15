@@ -47,6 +47,7 @@
 * implementing modularity on gasN functions
 * implementing modularity on calcN functions
 * implementing modularity on cgasN functions
+* implementing modularity on the rest of the above fucntions
 
 ## TO DO after damage control 
 * declare global variables somewhere
