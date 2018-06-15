@@ -11,25 +11,21 @@
 * remove datatype declarations
 * map EQ,GT,LT comparisons
 * map double precision to float declaration
-
+* manage implicit declarations
+* read all precision format options
+* map precision format
+* change input format to spaces instead of commas
+* convert labels to functions
 
 ## Accomplished manually
 
 * GOTO statements
-  * 99
-  * 999
-* pseudo-code upto line 22,768 for degrad
 * converted do loops till 22768 into for loops
 * converted array 
 
 ## TO-DO (22-29 )
 
-* manage implicit declarations
-* read all precision format options
-* map precision format
 * complete pseudo code for degrad
-* convert labels to functions
-* change input format to spaces instead of commas
 * learn working with hd5 database system
 
 # 13.06.2018
