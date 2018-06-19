@@ -28,7 +28,7 @@
 * complete pseudo code for degrad
 * learn working with hd5 database system
 
-# 13.06.2018
+#13.06.2018
 ## Structure : 
 * degrad1.py + 
 * csstfbN.py + 
