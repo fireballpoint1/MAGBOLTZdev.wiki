@@ -19,6 +19,7 @@
 ### OUTPUT                                                 
 
 ### MIPCALC
+* Run DONE
 * Syntax DONE 
 * GOTO DONE
 * Global DONE
