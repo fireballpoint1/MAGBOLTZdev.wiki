@@ -27,15 +27,31 @@
 ### CASSTOREB(NVAC,X,Y,Z)
 
 ### CSSTFBN
+* **CSSTFB1(NVAC,L1,DIST1)**           
   * Run DONE
   * Syntax DONE 
   * GOTO DONE
   * Global DONE
-* **CSSTFB1(NVAC,L1,DIST1)**           
 * **CSSTFB2(NVAC,L1,DIST1)**              
+  * Run DONE
+  * Syntax DONE 
+  * GOTO DONE
+  * Global DONE
 * **CSSTFB3(NVAC,L1,DIST1)**
+  * Run DONE
+  * Syntax DONE 
+  * GOTO DONE
+  * Global DONE
 * **CSSTFB4(NVAC,L1,DIST1)**
+  * Run DONE
+  * Syntax DONE 
+  * GOTO DONE
+  * Global DONE
 * **CSSTFB5(NVAC,L1,DIST1)**
+  * Run DONE
+  * Syntax DONE 
+  * GOTO DONE
+  * Global DONE
 
 ### COMPRESS(IDBG,ENSUM)
 
