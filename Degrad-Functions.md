@@ -19,6 +19,9 @@
 ### OUTPUT                                                 
 
 ### MIPCALC
+* Syntax DONE 
+* GOTO DONE
+* Global DONE
 
 ### CASSTOREB(NVAC,X,Y,Z)
 
