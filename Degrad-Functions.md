@@ -66,6 +66,10 @@
 * Globals DONE
 
 ### CONTROLB(IDBG,NVAC)
+  * Run DONE
+  * Global DONE
+  * Syntax DONE
+  * GOTO DONE 
 
 ### CALCB(NVAC,KGAS,LGAS,ELECEN,ISHELL)
 
