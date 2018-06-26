@@ -54,8 +54,16 @@
   * Global DONE
 
 ### COMPRESS(IDBG,ENSUM)
+* Run DONE
+* Syntax DONE
+* GOTO DONE
+* Globals DONE
 
 ### BREMSCASC(J11,EGAMMA,X0,Y0,Z0,T0,GDCX,GDCY,GDCZ,ILOW)
+* Run DONE
+* Syntax DONE
+* GOTO DONE
+* Globals DONE
 
 ### CONTROLB(IDBG,NVAC)
 
