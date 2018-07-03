@@ -56,5 +56,8 @@
   DOUBLE PRECISION def DMIN0(IA,IB)<br>
   DOUBLE PRECISION def DRAND48(DUMMY)<br>
 * increment all range second argument by 1 unit 
-#20.06.2018
+# 20.06.2018
 * Completed MIPCALC along with globals
+# 26.06.2018 - 3.07.2018
+* Setup slate
+* work on MONTEFE
